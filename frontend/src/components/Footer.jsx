@@ -1,6 +1,7 @@
 // components/Footer.jsx
 import React from "react";
 import { Link } from "react-router-dom";
+import { SIA_URL, WHATSAPP_DISPLAY, whatsappLink } from "../config/site";
 
 const Footer = () => {
   return (
@@ -10,13 +11,8 @@ const Footer = () => {
           <div>
             <h3 className="text-xl font-bold mb-4">Hoor's</h3>
             <p className="text-pink-800">
-              Hello! I'm Yasmeen mother of Hoor Fatima, the founder and artisan behind Hoor's. I
-              started creating handmade baby clothes because I believe your
-              little one deserves the very best. As a mom, I
-              understand the importance of soft, safe, and well-made clothing
-              for delicate skin. Each piece from Hoor's is personally designed
-              and stitched by me using high-quality, premium fabrics, ensuring
-              comfort, durability, and style.
+              Handmade baby dresses. Pick a dress or ask for a custom design, and
+              confirm your order in a quick WhatsApp chat.
             </p>
           </div>
 
@@ -29,34 +25,22 @@ const Footer = () => {
                 </Link>
               </li>
               <li>
-                <Link
-                  to="/products"
-                  className="text-pink-800 hover:text-pink-700"
-                >
+                <Link to="/products" className="text-pink-800 hover:text-pink-700">
                   All Products
                 </Link>
               </li>
               <li>
-                <Link
-                  to="/products/dress"
-                  className="text-pink-800 hover:text-pink-700"
-                >
+                <Link to="/products/dress" className="text-pink-800 hover:text-pink-700">
                   Dresses
                 </Link>
               </li>
               <li>
-                <Link
-                  to="/products/frock"
-                  className="text-pink-800 hover:text-pink-700"
-                >
+                <Link to="/products/frock" className="text-pink-800 hover:text-pink-700">
                   Frocks
                 </Link>
               </li>
               <li>
-                <Link
-                  to="/products/party"
-                  className="text-pink-800 hover:text-pink-700"
-                >
+                <Link to="/products/party" className="text-pink-800 hover:text-pink-700">
                   Party
                 </Link>
               </li>
@@ -64,21 +48,32 @@ const Footer = () => {
           </div>
 
           <div>
-            <h3 className="text-xl font-bold mb-4">Contact Us</h3>
-            <address className="not-italic text-pink-800">
-              <p>Plot 4028 Block 1</p>
-              <p>Scheme 33 Karachi</p>
-              <p>Email: hamidyasmeen793@gmail.com</p>
-              <p>Phone: (92) 312-2287869</p>
-            </address>
+            <h3 className="text-xl font-bold mb-4">Order on WhatsApp</h3>
+            <a
+              href={whatsappLink("Hi! I'd like to order from Hoor's (demo store).")}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 min-h-[44px] px-5 rounded-lg bg-pink-700 text-white font-semibold hover:bg-pink-800 transition-colors"
+            >
+              <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+              </svg>
+              WhatsApp {WHATSAPP_DISPLAY}
+            </a>
           </div>
         </div>
 
-        <div className="border-t border-pink-300 mt-8 pt-6 text-center text-pink-700">
+        <div className="border-t border-pink-300 mt-8 pt-6 text-center text-pink-700 space-y-1">
           <p>
-            &copy; {new Date().getFullYear()} Hoor's Handmade Baby Dresses. All
-            rights reserved.
+            <span className="inline-block rounded-full border border-pink-400 px-2 py-0.5 text-xs font-semibold uppercase tracking-wide mr-2">
+              Demo store
+            </span>
+            Demo store by{" "}
+            <a href={SIA_URL} target="_blank" rel="noopener noreferrer" className="underline hover:text-pink-900">
+              SIA Technologies
+            </a>
           </p>
+          <p>&copy; {new Date().getFullYear()} Hoor's</p>
         </div>
       </div>
     </footer>

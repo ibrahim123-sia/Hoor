@@ -17,10 +17,10 @@
 ## ✨ Features
 
 - **Category browsing** — dedicated views for Dresses, Frocks, Party wear, and All Products via dynamic routes (`/products/:category`).
-- **Product detail pages** — multi-image gallery with thumbnail navigation, star ratings, review counts, descriptions, and itemized product details.
+- **Product detail pages** — multi-image gallery with thumbnail navigation, descriptions, and itemized product details.
 - **WhatsApp ordering** — "Purchase This Product" and "Custom Order" buttons deep-link to WhatsApp with a pre-filled message for the selected item.
-- **Cart indicator** — add-to-cart state with a live item count badge in the navbar.
-- **Curated home sections** — hero banner, best sellers, new arrivals, feature highlights, testimonials, and a newsletter block.
+- **Bag to WhatsApp** — add items to a bag, then send the whole bag as one WhatsApp order from the navbar.
+- **Curated home sections** — hero banner, best sellers, new arrivals and feature highlights.
 - **Responsive UI** — mobile menu, adaptive grids, and a Playfair Display / pink-rose brand theme throughout.
 
 ## 🛠️ Tech Stack
@@ -73,7 +73,7 @@ Hoor-s-Clothes-brand-/
         ├── App.jsx           # Router + cart state
         ├── main.jsx
         ├── components/       # Navbar, Hero, BestSellers, NewArrivals,
-        │                     # Testimonials, Newsletter, Features,
+        │                     # Features,
         │                     # ProductCard, Footer
         ├── pages/            # Home, Products, ProductDetail
         ├── data/             # ProductsData.js (catalog)

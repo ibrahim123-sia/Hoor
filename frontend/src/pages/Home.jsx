@@ -4,8 +4,6 @@ import Hero from '../components/Hero'
 import NewArrivals from '../components/NewArrivals'
 import BestSellers from '../components/BestSellers'
 import Features from '../components/Features'
-import Testimonials from '../components/Testimonials'
-import Newsletter from '../components/Newsletter'
 
 const Home = ({ addToCart }) => {
   return (
@@ -14,8 +12,6 @@ const Home = ({ addToCart }) => {
       <Features />
       <NewArrivals addToCart={addToCart} />
       <BestSellers addToCart={addToCart} />
-      <Testimonials />
-      <Newsletter />
     </div>
   )
 }

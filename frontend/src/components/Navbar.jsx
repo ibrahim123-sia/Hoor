@@ -1,6 +1,7 @@
 // components/Navbar.jsx
 import React, { useState } from "react";
 import { Link, useLocation } from "react-router-dom";
+import { whatsappLink } from "../config/site";
 
 const Navbar = ({ cartItems }) => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -86,7 +87,29 @@ const Navbar = ({ cartItems }) => {
 
           {/* Cart Icon */}
           <div className="flex items-center">
-            <div className="relative">
+            <a
+              href={
+                cartItems.length > 0
+                  ? whatsappLink(
+                      `Hi! I'd like to order these from Hoor's:\n${cartItems
+                        .map((item) => `- ${item.name} (${item.price})`)
+                        .join("\n")}`
+                    )
+                  : undefined
+              }
+              onClick={(e) => {
+                if (cartItems.length === 0) e.preventDefault();
+              }}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label={
+                cartItems.length > 0
+                  ? `Send your bag (${cartItems.length} items) on WhatsApp`
+                  : "Your bag is empty"
+              }
+              title={cartItems.length > 0 ? "Send your bag on WhatsApp" : "Your bag is empty"}
+              className="relative flex h-11 w-11 items-center justify-center"
+            >
               <svg
                 xmlns="http://www.w3.org/2000/svg"
                 className="h-6 w-6"
@@ -106,7 +129,7 @@ const Navbar = ({ cartItems }) => {
                   {cartItems.length}
                 </span>
               )}
-            </div>
+            </a>
 
             {/* Mobile menu button */}
             <div className="md:hidden flex items-center">

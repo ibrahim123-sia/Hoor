@@ -28,8 +28,8 @@ const Features = () => {
           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
         </svg>
       ),
-      title: "Eco-Friendly",
-      description: "Sustainable practices and environmentally friendly materials"
+      title: "Custom Orders",
+      description: "Want a different colour or design? Ask for a custom dress on WhatsApp"
     },
     {
       icon: (
@@ -37,8 +37,8 @@ const Features = () => {
           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
         </svg>
       ),
-      title: "Secure Shopping",
-      description: "Safe and secure payment options for your peace of mind"
+      title: "Order on WhatsApp",
+      description: "No checkout forms. Confirm your order in a quick chat"
     }
   ]
 
@@ -53,7 +53,7 @@ const Features = () => {
           <h2 className="text-4xl font-playfair font-bold text-pink-800 mb-4">Why Choose Us</h2>
           <div className="w-24 h-1 bg-gradient-to-r from-pink-400 to-rose-300 mx-auto mb-6"></div>
           <p className="text-gray-600 max-w-2xl mx-auto">
-            We're committed to providing the finest quality baby clothing with exceptional service
+            Soft, handmade dresses for little ones, ordered the easy way
           </p>
         </div>
         
